@@ -1,0 +1,13 @@
+{
+  "workbench.editorAssociations": {
+    "*.copilotmd": "vscode.markdown.preview.editor",
+    "*.jfif": "default",
+    "*.dwg": "default",
+    "*.xlsx": "default",
+    "*.docx": "default",
+    "*.lnk": "default",
+    "*.parquet": "duckdb.dataFileViewer",
+    "*.csv": "duckdb.dataFileViewer",
+    "*.tsv": "duckdb.dataFileViewer"
+  }
+}
