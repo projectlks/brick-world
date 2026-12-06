@@ -1,3 +1,4 @@
+import {DESIGN_CATALOG} from './design-catalog.mjs';
 // Grid units: one stud horizontally; one plate vertically (1/3 world unit).
 export const UNIT_Y=1/3;
 export const MAX_BLOCKS=10000, MAX_COORD=512;
@@ -51,6 +52,11 @@ export const PARTS={
  motor:{"name":"Motor","w":2,"d":2,"h":3,"category":"Machines","shape":"brick"},
  gear:{"name":"Gear","w":1,"d":2,"h":6,"category":"Machines","shape":"gear"}
 };
+// Stable catalog IDs let imported worlds validate on both the browser and server.
+for(const design of DESIGN_CATALOG){
+ if(!PARTS[design.type])PARTS[design.type]={name:design.name,w:design.w,d:design.d,h:design.h,category:design.category,shape:design.shape,catalogOnly:true};
+ PARTS[design.type].designId=design.designId;
+}
 export const COLORS=['#e8494e','#f5b942','#f0df54','#31b781','#3998ee','#895be5','#f5f6fa','#252b37','#a9bacb','#ed7db0','#a66b43','#f5cd2f','#f57c00','#237841','#a85f9d','#c9ae7b','#583927'];
 export const dims=b=>{const p=PARTS[b.type];return {w:b.r%2?p.d:p.w,d:b.r%2?p.w:p.d,h:p.h}};
 export const center=b=>{const {w,d,h}=dims(b);return [b.x+w/2,(b.y+h/2)*UNIT_Y,b.z+d/2]};

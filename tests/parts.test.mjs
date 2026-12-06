@@ -32,7 +32,7 @@ test('every catalog part produces finite, bounded geometry and a usable mesh',()
 test('every part rotates, places, rejects overlaps and survives world JSON round trips',()=>{
  const all=[];
  for(const [i,type] of Object.keys(PARTS).entries())for(let r=0;r<4;r++){
-  const b=block(type,type+'-'+r,i*8,0,r*12,r),p=PARTS[type];
+  const b=block(type,type+'-'+r,(i%20)*24-240,0,Math.floor(i/20)*96+r*24,r),p=PARTS[type];
   assert.deepEqual(dims(b),{w:r%2?p.d:p.w,d:r%2?p.w:p.d,h:p.h});
   assert.equal(canBuild(b,occupancy([])),true,type+' ground');
   assert.equal(canPlace({...b,id:'overlap'},occupancy([b])),false,type+' collision');

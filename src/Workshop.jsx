@@ -4,6 +4,8 @@ import Link from "next/link";
 import Viewport from "./Viewport.jsx";
 import PartIcon from "./PartIcon.jsx";
 import StarterGuide from "./StarterGuide.jsx";
+import DesignImporter from "./DesignImporter.jsx";
+import {DESIGN_CATALOG, DESIGN_STORAGE_KEY, restoreDesignLibrary, rememberDesign} from "./design-catalog.mjs";
 import {HOUSE_NAME, houseTemplate, addHouseStep} from "./starter.mjs";
 import {
   PARTS,
@@ -18,7 +20,7 @@ import {
 } from "./blocks.mjs";
 import { history } from "./history.mjs";
 import { settleUnsupported } from "./gravity.mjs";
-import { connectedSelection, translateSelection } from "./selection.mjs";
+import { connectedSelection, translateSelection, rotateSelection } from "./selection.mjs";
 import { saveLocal, listLocal, deleteLocal } from "./storage.mjs";
 import { request, download } from "./client.mjs";
 export default function Workshop() {
@@ -36,6 +38,7 @@ export default function Workshop() {
     [category, setCategory] = useState("All"),
     [partSearch, setPartSearch] = useState(""),
     [houseGuide, setHouseGuide] = useState(false),
+    [designLibrary, setDesignLibrary] = useState([]),
     [selected, setSelected] = useState(null),
     [selectedIds, setSelectedIds] = useState([]),
     [message, status] = useState(
@@ -58,6 +61,11 @@ export default function Workshop() {
     dirty = useRef(false);
   const map = useMemo(() => occupancy(blocks), [blocks]);
   const active = blocks.find((b) => b.id === selected);
+  const availableTypes = new Set([
+    ...Object.keys(PARTS).filter(type => !PARTS[type].catalogOnly),
+    ...DESIGN_CATALOG.filter(p => designLibrary.includes(p.designId)).map(p => p.type),
+    ...blocks.map(b => b.type),
+  ]);
   const categories = [
     "All",
     ...new Set(Object.values(PARTS).map((p) => p.category)),
@@ -65,13 +73,15 @@ export default function Workshop() {
   const normalizePartSearch = (text) =>
     text.toLowerCase().replaceAll("\u00d7", "x").replace(/\s+/g, "");
   const visibleParts = Object.entries(PARTS).filter(
-    ([, p]) =>
+    ([type, p]) =>
+      availableTypes.has(type) &&
       (category === "All" || category === p.category) &&
-      normalizePartSearch(p.name + " " + p.category).includes(
+      normalizePartSearch(p.name + " " + p.category + " " + (p.designId || "")).includes(
         normalizePartSearch(partSearch),
       ),
   );
   useEffect(() => {
+    try { setDesignLibrary(restoreDesignLibrary(localStorage.getItem(DESIGN_STORAGE_KEY))); } catch {}
     request("me")
       .then((r) => setUser(r.user))
       .catch(() => {});
@@ -91,6 +101,17 @@ export default function Workshop() {
     dirty.current = true;
     dispatch({ type: "commit", blocks: next });
   };
+  function addDesign(design, chosenColor) {
+    if (sim || viewport.current?.isSettling()) return;
+    const ids = rememberDesign(designLibrary, design.designId);
+    setDesignLibrary(ids);
+    let persisted = true;
+    try { localStorage.setItem(DESIGN_STORAGE_KEY, JSON.stringify(ids)); } catch { persisted = false; }
+    setPart(design.type); setColor(chosenColor); setRotation(0); setTool("build");
+    setCategory(design.category); setPartSearch(design.designId); clearSelection(); setModal(null);
+    viewport.current?.refreshModels();
+    status("Design " + design.designId + " selected. Click the ground or a connected block to place it." + (persisted ? "" : " Browser storage is unavailable; library selection is temporary."));
+  }
   function clearSelection() {
     setSelected(null);
     setSelectedIds([]);
@@ -155,9 +176,25 @@ export default function Workshop() {
   }
   function edit(patch) {
     if (!active || sim || viewport.current?.isSettling()) return;
+    if (Object.keys(patch).length === 1 && Object.hasOwn(patch, "r")) {
+      const ids = selectedIds.length > 1
+        ? selectedIds
+        : connectedSelection(blocks, active.id, map);
+      const rotated = rotateSelection(blocks, ids, patch.r - active.r);
+      if (!rotated) {
+        status("Cannot rotate group: needs clear space within world limits and a ground or block connection.");
+        return;
+      }
+      if (rotated === blocks) return;
+      const settled = settleUnsupported(rotated);
+      const falling = settled.some((b, i) => b.y !== rotated[i].y);
+      commit(settled);
+      status(ids.length + (ids.length === 1 ? " block rotated." : " connected blocks rotated together.") + (falling ? " Disconnected blocks are falling." : ""));
+      return;
+    }
     if (selectedIds.length > 1) {
       if (Object.keys(patch).some((k) => !["x", "y", "z"].includes(k))) {
-        status("Select a single block to rotate or change its color.");
+        status("Select a single block to change its color.");
         return;
       }
       const delta = Object.fromEntries(
@@ -269,6 +306,10 @@ export default function Workshop() {
   function load(w, source = "new") {
     const clean = validateWorld(w);
     setHouseGuide(false);
+    const used = clean.blocks.map(b => PARTS[b.type].designId).filter(Boolean);
+    const ids = [...new Set([...designLibrary, ...used])];
+    setDesignLibrary(ids);
+    try { localStorage.setItem(DESIGN_STORAGE_KEY, JSON.stringify(ids)); } catch {}
     viewport.current?.stop();
     dispatch({ type: "reset", blocks: clean.blocks });
     setName(clean.name);
@@ -490,13 +531,14 @@ export default function Workshop() {
       </header>
       <div className="workspace">
         <aside className="library">
+          <button className="primary wide add-design-button" disabled={sim} onClick={() => setModal("design")}>+ Add by Design ID</button>
           <StarterGuide blocks={blocks} active={houseGuide} disabled={sim}
             onStart={() => startHouse()} onLoad={() => startHouse(true)} onAdd={placeHouseStep}
             onChoose={(p) => { setPart(p.type); setColor(p.color); setRotation(p.r); setTool("build"); }}
             onClose={() => setHouseGuide(false)} />
           <div className="panel-title">
             <span>PART LIBRARY</span>
-            <span>{Object.keys(PARTS).length} types</span>
+            <span>{availableTypes.size} types</span>
           </div>
           <div className="category-list">
             {categories.map((c) => (
@@ -534,6 +576,7 @@ export default function Workshop() {
                 title={p.name}>
                 <PartIcon part={p} color={k === "wheel" ? "#657080" : color} />
                 <span>{p.name}</span>
+                {p.designId && <small className="part-design-id">ID {p.designId}</small>}
               </button>
             ))}
           </div>
@@ -631,7 +674,7 @@ export default function Workshop() {
             ))}
             <span className="separator" />
             <button
-              disabled={sim || (tool === "select" && selectedIds.length > 1)}
+              disabled={sim}
               onClick={() =>
                 tool === "select" && active
                   ? edit({ r: (active.r + 1) % 4 })
@@ -652,6 +695,7 @@ export default function Workshop() {
         </main>
         <aside className="inspector">
           <div className="panel-title">INSPECTOR</div>
+          {PARTS[active?.type || part].designId && <p className="hint">Design ID {PARTS[active?.type || part].designId}</p>}
           {active ? (
             <>
               <h3>
@@ -661,7 +705,7 @@ export default function Workshop() {
               </h3>
               <p className="muted">
                 {selectedIds.length > 1
-                  ? "Move the whole connected group. Coordinates use the clicked block as the anchor."
+                  ? "Move or rotate the connected group. Coordinates use the clicked block as the anchor."
                   : "Selected block"}
               </p>
               <button
@@ -691,6 +735,10 @@ export default function Workshop() {
                   </label>
                 ))}
               </div>
+              <button className="wide" disabled={sim} onClick={() => edit({r: (active.r + 1) % 4})}>
+                {selectedIds.length > 1 ? "Rotate group 90° (R)" : "Rotate connected 90° (R)"}
+              </button>
+              <p className="hint">Rotates the selected block and every block connected above or below it around Y.</p>
               {selectedIds.length > 1 && (
                 <div className="category-list" aria-label="Move selected group">
                   {["x", "y", "z"].flatMap((axis) =>
@@ -807,7 +855,8 @@ export default function Workshop() {
           {busy ? "Working…" : "Ready"} · {blocks.length} parts
         </span>
       </footer>
-      {modal && (
+      {modal === "design" && <DesignImporter color={color} availableTypes={availableTypes} disabled={sim} onAdd={addDesign} onClose={() => setModal(null)} />}
+      {modal && modal !== "design" && (
         <div className="modal-backdrop" onClick={() => setModal(null)}>
           <section
             className="modal"

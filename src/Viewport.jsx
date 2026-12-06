@@ -13,7 +13,7 @@ import {
   UNIT_Y,
   MAX_BLOCKS,
 } from "./blocks.mjs";
-import { geometry, makeMesh, loadOverrides, partMaterial, disposeMaterial } from "./geometry.mjs";
+import { geometry, makeMesh, loadOverrides, partMaterial, disposeMaterial, loadWorldDesigns } from "./geometry.mjs";
 import { startPhysics } from "./physics.mjs";
 export default function Viewport(props) {
   const host = useRef(null),
@@ -415,6 +415,19 @@ export default function Viewport(props) {
       }
     });
     ro.observe(el);
+    let modelRequest = 0;
+    async function refreshModels() {
+      const request = ++modelRequest;
+      try {
+        await loadWorldDesigns(latest.current.blocks);
+        if (!disposed && request === modelRequest && !sim && !simPending) {
+          if (falling.length) return;
+          rebuild(latest.current.blocks);
+        }
+      } catch {
+        if (!disposed && request === modelRequest) latest.current.status("Some part models could not load. Using simplified shapes; re-open the world to retry.");
+      }
+    }
     function stop() {
       if (falling.length) updateFalling(Infinity);
       token++;
@@ -451,6 +464,8 @@ export default function Viewport(props) {
       latest.current.onSim(true);
       latest.current.status("Loading physics engine...");
       try {
+        await loadWorldDesigns(blocks);
+        if (disposed || t !== token) return;
         const next = await startPhysics(scene, blocks);
         if (disposed || t !== token) {
           next.dispose();
@@ -505,6 +520,7 @@ export default function Viewport(props) {
     async function exportGLB() {
       const g = new T.Group();
       try {
+        await loadWorldDesigns(blocks);
         for (const b of blocks) g.add(makeMesh(b));
         return await new GLTFExporter().parseAsync(g, { binary: true });
       } finally {
@@ -522,6 +538,7 @@ export default function Viewport(props) {
       exportGLB,
       invalidatePreview,
       isSettling: () => falling.length > 0,
+      refreshModels,
     };
     latest.current.onReady(api.current);
     rebuild(latest.current.blocks);
@@ -592,6 +609,7 @@ export default function Viewport(props) {
   }, []);
   useEffect(() => {
     api.current?.rebuild(props.blocks);
+    api.current?.refreshModels();
   }, [props.blocks]);
   useEffect(() => {
     api.current?.invalidatePreview();

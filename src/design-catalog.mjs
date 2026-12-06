@@ -1,0 +1,627 @@
+// Verified against the LDraw official library. Numeric LEGO Design IDs map to explicit LDraw mould variants.
+export const DESIGN_CATALOG = [
+  {
+    "designId": "3005",
+    "type": "b11",
+    "name": "1 × 1 brick",
+    "w": 1,
+    "d": 1,
+    "h": 3,
+    "category": "Bricks",
+    "shape": "brick",
+    "file": "3005.dat"
+  },
+  {
+    "designId": "3004",
+    "type": "b12",
+    "name": "1 × 2 brick",
+    "w": 1,
+    "d": 2,
+    "h": 3,
+    "category": "Bricks",
+    "shape": "brick",
+    "file": "3004.dat"
+  },
+  {
+    "designId": "3622",
+    "type": "b13",
+    "name": "1 × 3 brick",
+    "w": 1,
+    "d": 3,
+    "h": 3,
+    "category": "Bricks",
+    "shape": "brick",
+    "file": "3622.dat"
+  },
+  {
+    "designId": "3010",
+    "type": "b14",
+    "name": "1 × 4 brick",
+    "w": 1,
+    "d": 4,
+    "h": 3,
+    "category": "Bricks",
+    "shape": "brick",
+    "file": "3010.dat"
+  },
+  {
+    "designId": "3009",
+    "type": "b16",
+    "name": "1 × 6 brick",
+    "w": 1,
+    "d": 6,
+    "h": 3,
+    "category": "Bricks",
+    "shape": "brick",
+    "file": "3009.dat"
+  },
+  {
+    "designId": "3008",
+    "type": "b18",
+    "name": "1 × 8 brick",
+    "w": 1,
+    "d": 8,
+    "h": 3,
+    "category": "Bricks",
+    "shape": "brick",
+    "file": "3008.dat"
+  },
+  {
+    "designId": "6111",
+    "type": "design_6111",
+    "name": "1 × 10 brick",
+    "w": 1,
+    "d": 10,
+    "h": 3,
+    "category": "Bricks",
+    "shape": "brick",
+    "file": "6111.dat"
+  },
+  {
+    "designId": "6112",
+    "type": "design_6112",
+    "name": "1 × 12 brick",
+    "w": 1,
+    "d": 12,
+    "h": 3,
+    "category": "Bricks",
+    "shape": "brick",
+    "file": "6112.dat"
+  },
+  {
+    "designId": "2465",
+    "type": "design_2465",
+    "name": "1 × 16 brick",
+    "w": 1,
+    "d": 16,
+    "h": 3,
+    "category": "Bricks",
+    "shape": "brick",
+    "file": "2465.dat"
+  },
+  {
+    "designId": "3003",
+    "type": "b22",
+    "name": "2 × 2 brick",
+    "w": 2,
+    "d": 2,
+    "h": 3,
+    "category": "Bricks",
+    "shape": "brick",
+    "file": "3003.dat"
+  },
+  {
+    "designId": "3002",
+    "type": "b23",
+    "name": "2 × 3 brick",
+    "w": 2,
+    "d": 3,
+    "h": 3,
+    "category": "Bricks",
+    "shape": "brick",
+    "file": "3002.dat"
+  },
+  {
+    "designId": "3001",
+    "type": "b24",
+    "name": "2 × 4 brick",
+    "w": 2,
+    "d": 4,
+    "h": 3,
+    "category": "Bricks",
+    "shape": "brick",
+    "file": "3001.dat"
+  },
+  {
+    "designId": "2456",
+    "type": "b26",
+    "name": "2 × 6 brick",
+    "w": 2,
+    "d": 6,
+    "h": 3,
+    "category": "Bricks",
+    "shape": "brick",
+    "file": "2456.dat"
+  },
+  {
+    "designId": "3007",
+    "type": "design_3007",
+    "name": "2 × 8 brick",
+    "w": 2,
+    "d": 8,
+    "h": 3,
+    "category": "Bricks",
+    "shape": "brick",
+    "file": "3007.dat"
+  },
+  {
+    "designId": "2356",
+    "type": "design_2356",
+    "name": "4 × 6 brick",
+    "w": 4,
+    "d": 6,
+    "h": 3,
+    "category": "Bricks",
+    "shape": "brick",
+    "file": "2356.dat"
+  },
+  {
+    "designId": "4202",
+    "type": "design_4202",
+    "name": "4 × 12 brick",
+    "w": 4,
+    "d": 12,
+    "h": 3,
+    "category": "Bricks",
+    "shape": "brick",
+    "file": "4202.dat"
+  },
+  {
+    "designId": "3024",
+    "type": "p11",
+    "name": "1 × 1 plate",
+    "w": 1,
+    "d": 1,
+    "h": 1,
+    "category": "Plates",
+    "shape": "brick",
+    "file": "3024.dat"
+  },
+  {
+    "designId": "3023",
+    "type": "p12",
+    "name": "1 × 2 plate",
+    "w": 1,
+    "d": 2,
+    "h": 1,
+    "category": "Plates",
+    "shape": "brick",
+    "file": "3023.dat"
+  },
+  {
+    "designId": "3623",
+    "type": "p13",
+    "name": "1 × 3 plate",
+    "w": 1,
+    "d": 3,
+    "h": 1,
+    "category": "Plates",
+    "shape": "brick",
+    "file": "3623.dat"
+  },
+  {
+    "designId": "3710",
+    "type": "p14",
+    "name": "1 × 4 plate",
+    "w": 1,
+    "d": 4,
+    "h": 1,
+    "category": "Plates",
+    "shape": "brick",
+    "file": "3710.dat"
+  },
+  {
+    "designId": "3666",
+    "type": "p16",
+    "name": "1 × 6 plate",
+    "w": 1,
+    "d": 6,
+    "h": 1,
+    "category": "Plates",
+    "shape": "brick",
+    "file": "3666.dat"
+  },
+  {
+    "designId": "3460",
+    "type": "design_3460",
+    "name": "1 × 8 plate",
+    "w": 1,
+    "d": 8,
+    "h": 1,
+    "category": "Plates",
+    "shape": "brick",
+    "file": "3460.dat"
+  },
+  {
+    "designId": "4477",
+    "type": "design_4477",
+    "name": "1 × 10 plate",
+    "w": 1,
+    "d": 10,
+    "h": 1,
+    "category": "Plates",
+    "shape": "brick",
+    "file": "4477.dat"
+  },
+  {
+    "designId": "60479",
+    "type": "design_60479",
+    "name": "1 × 12 plate",
+    "w": 1,
+    "d": 12,
+    "h": 1,
+    "category": "Plates",
+    "shape": "brick",
+    "file": "60479.dat"
+  },
+  {
+    "designId": "3022",
+    "type": "p22",
+    "name": "2 × 2 plate",
+    "w": 2,
+    "d": 2,
+    "h": 1,
+    "category": "Plates",
+    "shape": "brick",
+    "file": "3022.dat"
+  },
+  {
+    "designId": "3021",
+    "type": "p23",
+    "name": "2 × 3 plate",
+    "w": 2,
+    "d": 3,
+    "h": 1,
+    "category": "Plates",
+    "shape": "brick",
+    "file": "3021.dat"
+  },
+  {
+    "designId": "3020",
+    "type": "p24",
+    "name": "2 × 4 plate",
+    "w": 2,
+    "d": 4,
+    "h": 1,
+    "category": "Plates",
+    "shape": "brick",
+    "file": "3020.dat"
+  },
+  {
+    "designId": "3795",
+    "type": "p26",
+    "name": "2 × 6 plate",
+    "w": 2,
+    "d": 6,
+    "h": 1,
+    "category": "Plates",
+    "shape": "brick",
+    "file": "3795.dat"
+  },
+  {
+    "designId": "3034",
+    "type": "p28",
+    "name": "2 × 8 plate",
+    "w": 2,
+    "d": 8,
+    "h": 1,
+    "category": "Plates",
+    "shape": "brick",
+    "file": "3034.dat"
+  },
+  {
+    "designId": "3832",
+    "type": "design_3832",
+    "name": "2 × 10 plate",
+    "w": 2,
+    "d": 10,
+    "h": 1,
+    "category": "Plates",
+    "shape": "brick",
+    "file": "3832.dat"
+  },
+  {
+    "designId": "2445",
+    "type": "design_2445",
+    "name": "2 × 12 plate",
+    "w": 2,
+    "d": 12,
+    "h": 1,
+    "category": "Plates",
+    "shape": "brick",
+    "file": "2445.dat"
+  },
+  {
+    "designId": "3031",
+    "type": "p44",
+    "name": "4 × 4 plate",
+    "w": 4,
+    "d": 4,
+    "h": 1,
+    "category": "Plates",
+    "shape": "brick",
+    "file": "3031.dat"
+  },
+  {
+    "designId": "3032",
+    "type": "p46",
+    "name": "4 × 6 plate",
+    "w": 4,
+    "d": 6,
+    "h": 1,
+    "category": "Plates",
+    "shape": "brick",
+    "file": "3032.dat"
+  },
+  {
+    "designId": "3035",
+    "type": "design_3035",
+    "name": "4 × 8 plate",
+    "w": 4,
+    "d": 8,
+    "h": 1,
+    "category": "Plates",
+    "shape": "brick",
+    "file": "3035.dat"
+  },
+  {
+    "designId": "3958",
+    "type": "design_3958",
+    "name": "6 × 6 plate",
+    "w": 6,
+    "d": 6,
+    "h": 1,
+    "category": "Plates",
+    "shape": "brick",
+    "file": "3958.dat"
+  },
+  {
+    "designId": "3036",
+    "type": "design_3036",
+    "name": "6 × 8 plate",
+    "w": 6,
+    "d": 8,
+    "h": 1,
+    "category": "Plates",
+    "shape": "brick",
+    "file": "3036.dat"
+  },
+  {
+    "designId": "3033",
+    "type": "design_3033",
+    "name": "6 × 10 plate",
+    "w": 6,
+    "d": 10,
+    "h": 1,
+    "category": "Plates",
+    "shape": "brick",
+    "file": "3033.dat"
+  },
+  {
+    "designId": "41539",
+    "type": "design_41539",
+    "name": "8 × 8 plate",
+    "w": 8,
+    "d": 8,
+    "h": 1,
+    "category": "Plates",
+    "shape": "brick",
+    "file": "41539.dat"
+  },
+  {
+    "designId": "3070",
+    "type": "t11",
+    "name": "1 × 1 tile",
+    "w": 1,
+    "d": 1,
+    "h": 1,
+    "category": "Tiles",
+    "shape": "tile",
+    "file": "3070b.dat"
+  },
+  {
+    "designId": "3069",
+    "type": "t12",
+    "name": "1 × 2 tile",
+    "w": 1,
+    "d": 2,
+    "h": 1,
+    "category": "Tiles",
+    "shape": "tile",
+    "file": "3069b.dat"
+  },
+  {
+    "designId": "63864",
+    "type": "design_63864",
+    "name": "1 × 3 tile",
+    "w": 1,
+    "d": 3,
+    "h": 1,
+    "category": "Tiles",
+    "shape": "tile",
+    "file": "63864.dat"
+  },
+  {
+    "designId": "2431",
+    "type": "t14",
+    "name": "1 × 4 tile",
+    "w": 1,
+    "d": 4,
+    "h": 1,
+    "category": "Tiles",
+    "shape": "tile",
+    "file": "2431.dat"
+  },
+  {
+    "designId": "6636",
+    "type": "t16",
+    "name": "1 × 6 tile",
+    "w": 1,
+    "d": 6,
+    "h": 1,
+    "category": "Tiles",
+    "shape": "tile",
+    "file": "6636.dat"
+  },
+  {
+    "designId": "4162",
+    "type": "design_4162",
+    "name": "1 × 8 tile",
+    "w": 1,
+    "d": 8,
+    "h": 1,
+    "category": "Tiles",
+    "shape": "tile",
+    "file": "4162.dat"
+  },
+  {
+    "designId": "3068",
+    "type": "t22",
+    "name": "2 × 2 tile",
+    "w": 2,
+    "d": 2,
+    "h": 1,
+    "category": "Tiles",
+    "shape": "tile",
+    "file": "3068b.dat"
+  },
+  {
+    "designId": "26603",
+    "type": "design_26603",
+    "name": "2 × 3 tile",
+    "w": 2,
+    "d": 3,
+    "h": 1,
+    "category": "Tiles",
+    "shape": "tile",
+    "file": "26603.dat"
+  },
+  {
+    "designId": "87079",
+    "type": "t24",
+    "name": "2 × 4 tile",
+    "w": 2,
+    "d": 4,
+    "h": 1,
+    "category": "Tiles",
+    "shape": "tile",
+    "file": "87079.dat"
+  },
+  {
+    "designId": "3039",
+    "type": "slope",
+    "name": "2 × 2 slope",
+    "w": 2,
+    "d": 2,
+    "h": 3,
+    "category": "Slopes",
+    "shape": "slope",
+    "file": "3039.dat"
+  },
+  {
+    "designId": "3040",
+    "type": "s12",
+    "name": "1 × 2 slope",
+    "w": 1,
+    "d": 2,
+    "h": 3,
+    "category": "Slopes",
+    "shape": "slope",
+    "file": "3040b.dat"
+  },
+  {
+    "designId": "4286",
+    "type": "s13",
+    "name": "1 × 3 slope",
+    "w": 1,
+    "d": 3,
+    "h": 3,
+    "category": "Slopes",
+    "shape": "slope",
+    "file": "4286.dat"
+  },
+  {
+    "designId": "3298",
+    "type": "design_3298",
+    "name": "2 × 3 slope",
+    "w": 2,
+    "d": 3,
+    "h": 3,
+    "category": "Slopes",
+    "shape": "slope",
+    "file": "3298.dat"
+  },
+  {
+    "designId": "3297",
+    "type": "design_3297",
+    "name": "4 × 3 slope",
+    "w": 4,
+    "d": 3,
+    "h": 3,
+    "category": "Slopes",
+    "shape": "slope",
+    "file": "3297.dat"
+  },
+  {
+    "designId": "3037",
+    "type": "design_3037",
+    "name": "4 × 2 slope",
+    "w": 4,
+    "d": 2,
+    "h": 3,
+    "category": "Slopes",
+    "shape": "slope",
+    "file": "3037.dat"
+  },
+  {
+    "designId": "3038",
+    "type": "design_3038",
+    "name": "3 × 2 slope",
+    "w": 3,
+    "d": 2,
+    "h": 3,
+    "category": "Slopes",
+    "shape": "slope",
+    "file": "3038.dat"
+  },
+  {
+    "designId": "54200",
+    "type": "cheese",
+    "name": "1 × 1 cheese slope",
+    "w": 1,
+    "d": 1,
+    "h": 2,
+    "category": "Slopes",
+    "shape": "slope",
+    "file": "54200.dat"
+  },
+  {
+    "designId": "85984",
+    "type": "design_85984",
+    "name": "2 × 1 cheese slope",
+    "w": 2,
+    "d": 1,
+    "h": 2,
+    "category": "Slopes",
+    "shape": "slope",
+    "file": "85984.dat"
+  }
+];
+const byId = new Map(DESIGN_CATALOG.map(p => [p.designId,p]));
+export function findDesign(input) {
+ const id = String(input ?? '').trim();
+ return /^\d{4,5}$/.test(id) ? byId.get(id) ?? null : null;
+}
+export const DESIGN_STORAGE_KEY='brick-world-design-library-v1';
+export function restoreDesignLibrary(value){try{const ids=JSON.parse(value??'[]');return Array.isArray(ids)?[...new Set(ids.filter(id=>typeof id==='string'&&byId.has(id)))]:[];}catch{return [];}}
+export function rememberDesign(ids,id){return byId.has(id)?[...new Set([...ids,id])]:ids;}

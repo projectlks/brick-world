@@ -1,0 +1,802 @@
+{
+  "source": "LDraw official parts library",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "retrieved": "2026-12-06T04:00:12.743Z",
+  "files": [
+    {
+      "url": "https://library.ldraw.org/library/official/parts/2356.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/stud4f4s.dat",
+      "author": "Willy Tschager [Holly-Wood]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/st4jfil3.dat",
+      "author": "Magnus Forsberg [MagFors]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/1-16tndis.dat",
+      "author": "Massimo Maso [Sirio]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/4-4edge.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/4-4cyli.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/1-8cylo.dat",
+      "author": "Tim Gould [timgould]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/1-8edge.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/1-8cyli.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/1-8ring3.dat",
+      "author": "Paul Easter [pneaster]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/filletp0s.dat",
+      "author": "Willy Tschager [Holly-Wood]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/box3u10p.dat",
+      "author": "Owen Burgoyne [C3POwen]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/filletp2s.dat",
+      "author": "Willy Tschager [Holly-Wood]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/box3u8p.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/box2-9.dat",
+      "author": "Mark Kennedy [mkennedy]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/filletp1s.dat",
+      "author": "Willy Tschager [Holly-Wood]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/rect3.dat",
+      "author": "Mark Kennedy [mkennedy]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/stud4.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/4-4ring3.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/box5.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/stug-4x1.dat",
+      "author": "Magnus Forsberg [MagFors]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/stud.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/4-4disc.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/stug-4x4.dat",
+      "author": "Tore Eriksson [Tore_Eriksson]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/stug-2x2.dat",
+      "author": "Steffen [Steffen]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/2445.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/2456.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/2465.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/s/2465s01.dat",
+      "author": "Michael Heidemann [mikeheide]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/stud3.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/3001.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/s/3001s01.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/box3u2p.dat",
+      "author": "Niels Karsdorp [nielsk]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/3002.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/s/3002s01.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/3003.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/s/3003s01.dat",
+      "author": "Steffen [Steffen]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/s/3003s02.dat",
+      "author": "Owen Burgoyne [C3POwen]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/3004.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/s/3004s01.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/box4t.dat",
+      "author": "Tore Eriksson [Tore_Eriksson]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/3005.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/s/3005s01.dat",
+      "author": "Willy Tschager [Holly-Wood]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/3007.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/s/3007s01.dat",
+      "author": "Michael Heidemann [mikeheide]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/stug-1x8.dat",
+      "author": "Steffen [Steffen]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/stug4-1x7.dat",
+      "author": "Steffen [Steffen]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/boxjcyl4.dat",
+      "author": "Philippe Hurbain [Philo]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/1-16edge.dat",
+      "author": "Marc Klein [marckl]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/box3u5p.dat",
+      "author": "Willy Tschager [Holly-Wood]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/3008.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/s/3008s01.dat",
+      "author": "Takeshi Takahashi [RainbowDolphin]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/stug3-1x7.dat",
+      "author": "Steffen [Steffen]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/3009.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/s/3009s01.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/3010.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/s/3010s01.dat",
+      "author": "Willy Tschager [Holly-Wood]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/stug-1x4.dat",
+      "author": "Steffen [Steffen]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/stug3-1x3.dat",
+      "author": "Steffen [Steffen]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/3020.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/3021.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/3022.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/3023.dat",
+      "author": "Orion Pobursky [OrionP]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/3023b.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/s/3023bs01.dat",
+      "author": "Massimo Maso [Sirio]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/stug-1x2.dat",
+      "author": "Steffen [Steffen]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/3024.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/s/3024s01.dat",
+      "author": "Tore Eriksson [Tore_Eriksson]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/3031.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/3032.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/3033.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/3034.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/3035.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/3036.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/3460.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/s/3460s01.dat",
+      "author": "Massimo Maso [Sirio]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/3622.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/s/3622s01.dat",
+      "author": "Takeshi Takahashi [RainbowDolphin]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/stug-1x3.dat",
+      "author": "Steffen [Steffen]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/stug3-1x2.dat",
+      "author": "Steffen [Steffen]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/3623.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/s/3623s01.dat",
+      "author": "Massimo Maso [Sirio]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/3666.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/s/3666s01.dat",
+      "author": "Massimo Maso [Sirio]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/stug3-1x5.dat",
+      "author": "Steffen [Steffen]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/stug-1x6.dat",
+      "author": "Steffen [Steffen]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/3710.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/s/3710s01.dat",
+      "author": "Massimo Maso [Sirio]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/3795.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/3832.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/3958.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/stug-6x6.dat",
+      "author": "Tore Eriksson [Tore_Eriksson]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/stug-3x3.dat",
+      "author": "Steve Bliss [sbliss]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/stug4-5x5.dat",
+      "author": "Steffen [Steffen]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/stug4-4x4.dat",
+      "author": "Steffen [Steffen]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/stug4-2x2.dat",
+      "author": "Steffen [Steffen]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/stug4-1x4.dat",
+      "author": "Steffen [Steffen]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/stug4-1x5.dat",
+      "author": "Steffen [Steffen]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/4202.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/4477.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/60479.dat",
+      "author": "Philippe Hurbain [Philo]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/6111.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/6112.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/41539.dat",
+      "author": "Martin G Cormier",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/3070b.dat",
+      "author": "Chris Dee [cwdee]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/s/3070bs01.dat",
+      "author": "Chris Dee [cwdee]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/box4.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/3069b.dat",
+      "author": "Santeri Piippo [arezey]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/s/3069bs01.dat",
+      "author": "Santeri Piippo [arezey]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/63864.dat",
+      "author": "Tim Gould [timgould]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/s/63864s01.dat",
+      "author": "Ulrich Röder [UR]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/2431.dat",
+      "author": "Santeri Piippo [arezey]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/s/2431s01.dat",
+      "author": "Santeri Piippo [arezey]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/6636.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/s/6636s01.dat",
+      "author": "Takeshi Takahashi [RainbowDolphin]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/4162.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/s/4162s01.dat",
+      "author": "Philippe Hurbain [Philo]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/3068b.dat",
+      "author": "Takeshi Takahashi [RainbowDolphin]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/s/3068bs01.dat",
+      "author": "Willy Tschager [Holly-Wood]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/4-4ndis.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/26603.dat",
+      "author": "Philippe Hurbain [Philo]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/s/26603s01.dat",
+      "author": "Philippe Hurbain [Philo]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/stug4-1x2.dat",
+      "author": "Steffen [Steffen]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/87079.dat",
+      "author": "Tim Gould [timgould]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/s/87079s01.dat",
+      "author": "Philippe Hurbain [Philo]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/3039.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/s/3039s01.dat",
+      "author": "Willy Tschager [Holly-Wood]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/stud4a.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/2-4cyli.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/1-4cyls.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/2-4edge.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/2-4chrd.dat",
+      "author": "Philippe Hurbain [Philo]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/2-4ndis.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/box3u4a.dat",
+      "author": "Niels Karsdorp [nielsk]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/rect.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/box4-4a.dat",
+      "author": "Willy Tschager [Holly-Wood]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/3040b.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/s/3040s01.dat",
+      "author": "Orion Pobursky [OrionP]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/stud3a.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/4286.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/s/4286s01.dat",
+      "author": "Chris Böhnke [KnightOfTarenta]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/box2-5.dat",
+      "author": "Steffen [Steffen]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/box2-7.dat",
+      "author": "Willy Tschager [Holly-Wood]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/recte3.dat",
+      "author": "Steffen [Steffen]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/4-4cylse.dat",
+      "author": "Willy Tschager [Holly-Wood]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/4-4cyls.dat",
+      "author": "Donald Sutter [technog]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/3298.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/s/3298s01.dat",
+      "author": "Mark Kennedy [mkennedy]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/p/stud4s.dat",
+      "author": "Willy Tschager [Holly-Wood]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/3297.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/s/3297s01.dat",
+      "author": "Franklin W. Cain [fwcain]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/3037.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/s/3037s01.dat",
+      "author": "Orion Pobursky [OrionP]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/3038.dat",
+      "author": "James Jessiman",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/s/3038s01.dat",
+      "author": "Mark Chittenden [mdublade]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/54200.dat",
+      "author": "Orion Pobursky [OrionP]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/s/54200s01.dat",
+      "author": "Orion Pobursky [OrionP]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/85984.dat",
+      "author": "Magnus Forsberg [MagFors]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://library.ldraw.org/library/official/parts/s/85984s01.dat",
+      "author": "Magnus Forsberg [MagFors]",
+      "license": "CC BY 4.0"
+    }
+  ]
+}

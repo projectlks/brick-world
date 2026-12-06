@@ -28,3 +28,25 @@ export function translateSelection(blocks,ids,delta){
  const replacements=new Map(translated.map(b=>[b.id,b]));
  return blocks.map(b=>replacements.get(b.id)??b);
 }
+
+// Quarter turns around Y, keeping the selection's minimum X/Z grid corner fixed.
+// This also keeps odd/even footprints on whole studs and makes four turns reversible.
+export function rotateSelection(blocks,ids,turns=1){
+ if(!ids.length||!Number.isInteger(turns))return null;
+ const selected=new Set(ids),moving=blocks.filter(b=>selected.has(b.id));
+ if(moving.length!==selected.size)return null;
+ const steps=((turns%4)+4)%4;
+ if(!steps)return blocks;
+ let minX=Infinity,minZ=Infinity,maxX=-Infinity,maxZ=-Infinity;
+ for(const b of moving){const {w,d}=dims(b);minX=Math.min(minX,b.x);minZ=Math.min(minZ,b.z);maxX=Math.max(maxX,b.x+w);maxZ=Math.max(maxZ,b.z+d);}
+ let rotated=moving,width=maxX-minX,depth=maxZ-minZ;
+ for(let i=0;i<steps;i++){
+  rotated=rotated.map(b=>({...b,x:minX+b.z-minZ,z:minZ+width-(b.x-minX)-dims(b).w,r:(b.r+1)%4}));
+  [width,depth]=[depth,width];
+ }
+ const map=occupancy(blocks);
+ if(!rotated.every(b=>canPlace(b,map,selected)))return null;
+ if(!rotated.some(b=>canBuild(b,map,selected)))return null;
+ const replacements=new Map(rotated.map(b=>[b.id,b]));
+ return blocks.map(b=>replacements.get(b.id)??b);
+}
